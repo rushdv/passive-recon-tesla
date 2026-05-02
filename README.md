@@ -55,7 +55,16 @@ To understand how real-world organizations expose their digital footprint and ho
 
 ## 📄 Full Report
 
-👉 [Download Full Report](./Task%2003%20-%20Report%20(1).pdf)
+👉 [Download Full Report](./report/tesla-recon-report.pdf)
+
+---
+
+## 📸 Sample Screenshots
+
+*(Sensitive data redacted)*
+
+![Subdomain Enumeration](./screenshots/sublister%2001.png)
+![Shodan Results](./screenshots/shodan%2001.png)
 
 ---
 
